@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/loan2-form/static/css/main.4c687222.css",
+    "main.js": "/loan2-form/static/js/main.deec4833.js",
+    "static/js/453.a1d65893.chunk.js": "/loan2-form/static/js/453.a1d65893.chunk.js",
+    "static/media/logo.svg": "/loan2-form/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/loan2-form/index.html",
+    "main.4c687222.css.map": "/loan2-form/static/css/main.4c687222.css.map",
+    "main.deec4833.js.map": "/loan2-form/static/js/main.deec4833.js.map",
+    "453.a1d65893.chunk.js.map": "/loan2-form/static/js/453.a1d65893.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c687222.css",
+    "static/js/main.deec4833.js"
+  ]
+}
